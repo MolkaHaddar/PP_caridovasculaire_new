@@ -1,0 +1,5 @@
+{
+  "name": "Cardiovascular Disease Detection AI",
+  "description": "An AI-powered application to assess the risk of cardiovascular disease based on user-provided health metrics. This application is a demonstration and does not provide real medical advice.",
+  "requestFramePermissions": []
+}
